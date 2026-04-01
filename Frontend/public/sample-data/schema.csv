@@ -1,0 +1,38 @@
+# CSV Schema for LinkedIn Growth Dashboard
+
+## Required Columns
+
+| Column | Type | Description | Example |
+|--------|------|-------------|---------|
+| Date | YYYY-MM-DD | Batch date | 2025-04-01 |
+| Name | String | Full name | Rahul Sharma |
+| Role | String | Current job title | CTO, Founder, HR Manager |
+| Company | String | Company name | Fractal Analytics |
+| Category | Enum | One of: Founder, Co-founder, HR, Leader, Engineer | Founder |
+| Priority | Enum | One of: High, Medium, Low | High |
+| LinkedIn_URL | URL | LinkedIn profile or search URL | https://linkedin.com/in/... |
+| Why_Connect | String | 1-line reason | Leading NLP research |
+| Status | Enum | One of: Pending, Sent, Connected, Skipped, Not Found | Pending |
+
+## Example CSV
+
+```csv
+Date,Name,Role,Company,Category,Priority,LinkedIn_URL,Why_Connect,Status
+2025-04-01,Rahul Sharma,CTO,Fractal Analytics,Founder,High,https://www.linkedin.com/search/results/people/?keywords=Rahul%20Sharma%20Fractal,Leading NLP research in India,Pending
+2025-04-01,Priya Patel,HR,Razorpay AI,HR,Medium,https://www.linkedin.com/search/results/people/?keywords=Priya%20Patel%20Razorpay,Hiring ML engineers actively,Pending
+```
+
+## LinkedIn Search URL Format
+
+Instead of direct profile URLs (which Claude can't find), use search URLs:
+
+```
+https://www.linkedin.com/search/results/people/?keywords={name}%20{company}&origin=GLOBAL_SEARCH_HEADER
+```
+
+Example:
+```
+https://www.linkedin.com/search/results/people/?keywords=Rahul%20Sharma%20Fractal%20Analytics&origin=GLOBAL_SEARCH_HEADER
+```
+
+This opens LinkedIn search with the person's name + company, making it easy to find and connect.

@@ -1,0 +1,31 @@
+{
+  "name": "linkedin-growth-backend",
+  "version": "1.0.0",
+  "description": "Backend API for LinkedIn Growth Dashboard with SQLite",
+  "main": "dist/server.js",
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch src/server.ts",
+    "build": "tsc",
+    "start": "node dist/server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "multer": "^1.4.5-lts.1",
+    "xlsx": "^0.18.5",
+    "papaparse": "^5.4.1",
+    "better-sqlite3": "^11.5.0"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.0",
+    "@types/cors": "^2.8.17",
+    "@types/multer": "^1.4.12",
+    "@types/papaparse": "^5.3.15",
+    "@types/better-sqlite3": "^7.6.11",
+    "@types/node": "^22.8.1",
+    "typescript": "^5.6.3",
+    "tsx": "^4.19.2"
+  }
+}

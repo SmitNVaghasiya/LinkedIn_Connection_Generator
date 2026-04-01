@@ -1,0 +1,26 @@
+# AI/Agent Data
+.agent/
+.qwen/
+stitch/
+
+# Dependencies
+node_modules/
+Frontend/node_modules/
+Backend/node_modules/
+
+# Build outputs
+Frontend/dist/
+Backend/dist/
+Backend/out/
+
+# Environment secrets
+.env
+Backend/.env
+Frontend/.env
+
+# Local Database (Optional: keep if you want to share data)
+# Backend/data/*.db
+
+# OS files
+.DS_Store
+Thumbs.db
